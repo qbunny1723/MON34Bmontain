@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登頂計畫 3D｜森林闖關競速</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script type="importmap">{"imports": {"three": "{{ url_for('static', filename='vendor/three.module.min.js') }}"}}</script>
+</head>
+<body>
+<div id="app">
+  <section id="stage" aria-label="3D 森林步道棋盤">
+    <canvas id="gl" tabindex="0" aria-label="3D 棋盤畫面"></canvas>
+    <div id="overlay" aria-hidden="true"></div>
+    <div id="topbar">
+      <span id="phase" class="chip" role="status" aria-live="polite">載入中…</span>
+      <span id="turnchip" class="chip turn"></span>
+    </div>
+    <div id="dicebox" class="readout" aria-live="polite"></div>
+    <div id="camctl" role="toolbar" aria-label="鏡頭">
+      <button data-view="full" title="全景（鍵 1）">全景</button>
+      <button data-view="play" class="on" title="遊玩視角（鍵 2）">遊玩</button>
+      <button data-view="top" title="俯視（鍵 3）">俯視</button>
+      <label class="tog" title="自動運鏡（鍵 C）"><input type="checkbox" id="autocam" checked> 自動運鏡</label>
+    </div>
+    <button id="skip" hidden title="跳過動畫（Esc / S）">跳過動畫 ⏭</button>
+    <div id="toast" role="alert" hidden></div>
+    <div id="introskip" hidden>點一下或按任意鍵跳過開場</div>
+  </section>
+
+  <aside id="panel">
+    <header>
+      <h1>登頂計畫 <small>Summit Plan 3D</small></h1>
+      <p class="sub">森林步道 100 格・雙骰競速・最先剛好登上第 100 格者獲勝</p>
+    </header>
+    <div class="card next">
+      <div class="label">下一步</div>
+      <div id="nexttext">—</div>
+      <button id="act" class="primary" disabled>—</button>
+      <div class="hint">快捷鍵：空白鍵／Enter 執行・1/2/3 切換視角・S 跳過動畫</div>
+    </div>
+    <div class="card">
+      <div class="label">結果</div>
+      <div id="effect" aria-live="polite">—</div>
+    </div>
+    <div class="card">
+      <div class="label">玩家</div>
+      <ol id="players"></ol>
+    </div>
+    <div class="card">
+      <div class="label">紀錄</div>
+      <ul id="log"></ul>
+    </div>
+    <div class="card row">
+      <button id="btn-rules">規則與圖鑑</button>
+      <button id="btn-restart">重新開局</button>
+      <button id="btn-setup">換人數／名字</button>
+    </div>
+    <div class="card row settings">
+      <label>播放速度
+        <select id="speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2.5">2.5×</option></select>
+      </label>
+      <label class="tog"><input type="checkbox" id="lowpower"> 低效能模式</label>
+    </div>
+    <footer id="ver"></footer>
+  </aside>
+</div>
+
+<dialog id="setup">
+  <form method="dialog" id="setupform">
+    <h2>🏔️ 登頂計畫・開局設定</h2>
+    <label>遊玩人數
+      <select id="count"><option>2</option><option>3</option><option selected>4</option></select>
+    </label>
+    <div id="names"></div>
+    <p class="small">所有人從第 1 格出發。開局先擲雙骰比大小，點數大的先走，平手者加賽重骰。</p>
+    <div class="row"><button id="setupgo" class="primary" value="go">開始遊戲</button></div>
+  </form>
+</dialog>
+
+<dialog id="rules">
+  <div class="dlg">
+    <h2>規則與圖鑑</h2>
+    <div id="rulesbody"></div>
+    <div class="row"><button class="primary" id="rulesclose">關閉</button></div>
+  </div>
+</dialog>
+
+<dialog id="result">
+  <div class="dlg">
+    <h2 id="resulttitle">🏆 登頂成功</h2>
+    <ol id="ranking"></ol>
+    <div class="row">
+      <button class="primary" id="again">再玩一局（同樣玩家）</button>
+      <button id="again-setup">換人數／名字</button>
+      <button id="lookboard">回去看棋盤</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="confirm">
+  <div class="dlg">
+    <p id="confirmtext"></p>
+    <div class="row"><button class="primary" id="confirmyes">確定</button><button id="confirmno">取消</button></div>
+  </div>
+</dialog>
+
+<script>window.SUMMIT_TEST = {{ 'true' if test_mode else 'false' }};</script>
+<script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

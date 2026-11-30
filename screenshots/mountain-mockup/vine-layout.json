@@ -1,0 +1,73 @@
+{
+  "url": "http://127.0.0.1:5037/",
+  "limit": {
+    "sameFaceDeg": 25,
+    "minRise": 1,
+    "maxLength": 4.5,
+    "maxHoriz": 3
+  },
+  "results": [
+    {
+      "vine": "7→32",
+      "dθ": 0,
+      "horiz": 0.94,
+      "rise": 1.15,
+      "length": 1.48,
+      "between": [],
+      "checks": {
+        "同一面": true,
+        "往上一層": true,
+        "中間沒隔路": true,
+        "不繞遠": true
+      },
+      "ok": true
+    },
+    {
+      "vine": "18→50",
+      "dθ": 0,
+      "horiz": 1.23,
+      "rise": 1.15,
+      "length": 1.68,
+      "between": [],
+      "checks": {
+        "同一面": true,
+        "往上一層": true,
+        "中間沒隔路": true,
+        "不繞遠": true
+      },
+      "ok": true
+    },
+    {
+      "vine": "47→56",
+      "dθ": -10.6,
+      "horiz": 1.21,
+      "rise": 1.15,
+      "length": 1.67,
+      "between": [],
+      "checks": {
+        "同一面": true,
+        "往上一層": true,
+        "中間沒隔路": true,
+        "不繞遠": true
+      },
+      "ok": true
+    },
+    {
+      "vine": "65→88",
+      "dθ": 0,
+      "horiz": 0.77,
+      "rise": 1.15,
+      "length": 1.38,
+      "between": [],
+      "checks": {
+        "同一面": true,
+        "往上一層": true,
+        "中間沒隔路": true,
+        "不繞遠": true
+      },
+      "ok": true
+    }
+  ],
+  "clashes": [],
+  "date": "2026-11-23T06:29:16.247Z"
+}

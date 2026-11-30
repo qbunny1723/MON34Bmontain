@@ -1,0 +1,232 @@
+{
+  "browser": "edge",
+  "exe": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "date": "2026-11-23T06:29:13.545Z",
+  "results": [
+    {
+      "name": "開場可跳過（≤3 秒）",
+      "ok": true,
+      "detail": "671 ms"
+    },
+    {
+      "name": "初始狀態：4 人、全員第 1 格、比大小階段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "平手者加賽：小松、苔苔",
+      "ok": true,
+      "detail": "[0,1]"
+    },
+    {
+      "name": "加賽後與其他人同分也要再重骰（原程式行為）",
+      "ok": true,
+      "detail": "[1,3]"
+    },
+    {
+      "name": "出發順序：橘標→小松→苔苔→溪石",
+      "ok": true,
+      "detail": "[2,0,1,3]"
+    },
+    {
+      "name": "快速連點只送出 1 次動作",
+      "ok": true,
+      "detail": "送出 1 次"
+    },
+    {
+      "name": "事件一 雙骰前進：橘標 1→5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：雙骰前進",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重送同一動作識別碼被拒（409 duplicate）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "過時版本被拒（409 stale）並附權威狀態",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "過時操作：只顯示原因、不播放成功演出",
+      "ok": true,
+      "detail": "畫面狀態已過時，已同步為最新狀態"
+    },
+    {
+      "name": "畫面與 Flask 一致：拒絕後同步",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "藤蔓：橘標 7→32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：藤蔓",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "事件二 落石：苔苔停在 15 並標記休息",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：落石",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "事件二 動物：溪石 38→退回補給站 20",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：動物退格",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "補給站：進入獎勵骰階段，仍是橘標",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "獎勵骰 40→45 再觸發落石",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：獎勵骰",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "小松 13→15 落石；苔苔休息一回合後輪到溪石",
+      "ok": true,
+      "detail": "current=3 苔苔skip=false"
+    },
+    {
+      "name": "畫面與 Flask 一致：休息",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "連續兩人休息後輪到苔苔",
+      "ok": true,
+      "detail": "current=1"
+    },
+    {
+      "name": "落石休息一回合後正常恢復（苔苔 15→18→藤蔓 50）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "跳過動畫立即套用最新狀態",
+      "ok": true,
+      "detail": "444 ms"
+    },
+    {
+      "name": "畫面與 Flask 一致：跳過動畫後",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "關閉自動運鏡時鏡頭不移動",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "鍵 3 切到俯視",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：背景分頁恢復",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "事件三 終點反彈：97 擲 6 → 100 退 3 → 97",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：終點反彈",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "反彈落點再判定：98 擲 12 → 90 落石",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "鍵盤空白鍵可擲骰；剛好 100 獲勝",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "結算排行：橘標第一，其餘依格數",
+      "ok": true,
+      "detail": " 橘標　第 100 格　🚩 登頂 |  溪石　第 60 格　距山頂 40 格 |  苔苔　第 40 格　距山頂 60 格 |  小松　第 30 格　距山頂 70 格"
+    },
+    {
+      "name": "終局後拒絕動作",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重開後回到初始狀態（同樣 4 位玩家、全員第 1 格、版本 1）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "畫面與 Flask 一致：重開",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "隨機骰序完整一局可以打到結算",
+      "ok": true,
+      "detail": "54 次操作"
+    },
+    {
+      "name": "待機時山背面的棋偶顯示剪影、正面的不顯示",
+      "ok": true,
+      "detail": "[true,false,false,false]"
+    },
+    {
+      "name": "行動時鏡頭繞到山背面那一面（自動運鏡）",
+      "ok": true,
+      "detail": "同向程度 1.00"
+    },
+    {
+      "name": "畫面與 Flask 一致：山背面行動",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "窄視窗沒有水平捲動",
+      "ok": true,
+      "detail": "scrollWidth=390"
+    },
+    {
+      "name": "窄視窗主要按鈕可見且夠大",
+      "ok": true,
+      "detail": "寬 336px"
+    },
+    {
+      "name": "沒有 JavaScript 錯誤",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
